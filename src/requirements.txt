@@ -1,0 +1,6 @@
+# Packages for Streamlit Community Cloud (it looks for requirements.txt next to src/dashboard_app.py first).
+# Same packages and versions as requirements-dashboard.txt in the main folder.
+streamlit==1.65.0
+pandas==3.0.6
+plotly==7.1.0
+numpy==2.5.3
