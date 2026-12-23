@@ -1,0 +1,41 @@
+horizon_months,inputs,beats_food_only,beats_same_as_last
+1,Food inflation only,-,2 of 3
+1,+ fuel and USD,2 of 3,3 of 3
+1,"+ FAO (all, cereals, oils)",2 of 3,3 of 3
+1,+ PPI 12-month changes,3 of 3,3 of 3
+1,"+ PPI food (crop, food mfg)",2 of 3,3 of 3
+1,+ FAO and PPI,2 of 3,3 of 3
+1,+ FAO and PPI small,2 of 3,3 of 3
+1,+ all four factors,1 of 3,3 of 3
+3,Food inflation only,-,2 of 3
+3,+ fuel and USD,2 of 3,2 of 3
+3,"+ FAO (all, cereals, oils)",1 of 3,3 of 3
+3,+ PPI 12-month changes,2 of 3,2 of 3
+3,"+ PPI food (crop, food mfg)",1 of 3,3 of 3
+3,+ FAO and PPI,2 of 3,3 of 3
+3,+ FAO and PPI small,2 of 3,3 of 3
+3,+ all four factors,1 of 3,2 of 3
+6,Food inflation only,-,2 of 3
+6,+ fuel and USD,1 of 3,2 of 3
+6,"+ FAO (all, cereals, oils)",2 of 3,2 of 3
+6,+ PPI 12-month changes,2 of 3,2 of 3
+6,"+ PPI food (crop, food mfg)",2 of 3,3 of 3
+6,+ FAO and PPI,2 of 3,2 of 3
+6,+ FAO and PPI small,2 of 3,3 of 3
+6,+ all four factors,1 of 3,2 of 3
+9,Food inflation only,-,3 of 3
+9,+ fuel and USD,1 of 3,3 of 3
+9,"+ FAO (all, cereals, oils)",2 of 3,2 of 3
+9,+ PPI 12-month changes,3 of 3,3 of 3
+9,"+ PPI food (crop, food mfg)",2 of 3,3 of 3
+9,+ FAO and PPI,2 of 3,2 of 3
+9,+ FAO and PPI small,3 of 3,3 of 3
+9,+ all four factors,1 of 3,3 of 3
+12,Food inflation only,-,3 of 3
+12,+ fuel and USD,3 of 3,3 of 3
+12,"+ FAO (all, cereals, oils)",1 of 3,3 of 3
+12,+ PPI 12-month changes,3 of 3,3 of 3
+12,"+ PPI food (crop, food mfg)",2 of 3,3 of 3
+12,+ FAO and PPI,2 of 3,3 of 3
+12,+ FAO and PPI small,2 of 3,3 of 3
+12,+ all four factors,2 of 3,3 of 3

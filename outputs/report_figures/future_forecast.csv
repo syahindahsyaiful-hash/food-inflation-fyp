@@ -1,0 +1,6 @@
+horizon_months,target_month,forecast_mean,forecast_std,forecast_min,forecast_max,same_as_last_value,expected_change,primary_test_MAE,direction,direction_shown_in_dashboard
+1,2026-09,2.0286,0.0855,1.8984,2.1334,1.9,0.1286,0.2154,Stable,No clear change
+3,2026-11,2.045,0.2907,1.8541,2.6177,1.9,0.145,0.4785,Stable,No clear change
+6,2027-02,2.0699,0.1371,1.9335,2.2635,1.9,0.1699,0.8664,Stable,No clear change
+9,2027-05,2.2105,0.1372,2.0868,2.469,1.9,0.3105,1.1893,Stable,No clear change
+12,2027-08,2.1171,0.1445,1.9088,2.3399,1.9,0.2171,0.7716,Stable,No clear change

@@ -1,0 +1,26 @@
+horizon_months,inputs,epochs_mean,epochs_min,epochs_max
+1,+ FAO,17.4,16,19
+1,+ FAO and PPI,21.6,17,29
+1,+ PPI (12-month changes),18.0,17,19
+1,+ fuel and USD,23.0,19,32
+1,Food inflation only,21.2,19,27
+3,+ FAO,24.2,17,29
+3,+ FAO and PPI,25.4,23,29
+3,+ PPI (12-month changes),26.6,19,45
+3,+ fuel and USD,22.0,21,24
+3,Food inflation only,20.2,19,21
+6,+ FAO,57.2,47,74
+6,+ FAO and PPI,59.2,26,88
+6,+ PPI (12-month changes),60.2,47,69
+6,+ fuel and USD,22.0,21,23
+6,Food inflation only,20.4,19,21
+9,+ FAO,11.0,11,11
+9,+ FAO and PPI,49.6,11,81
+9,+ PPI (12-month changes),69.4,32,99
+9,+ fuel and USD,33.6,32,35
+9,Food inflation only,11.0,11,11
+12,+ FAO,11.0,11,11
+12,+ FAO and PPI,11.0,11,11
+12,+ PPI (12-month changes),58.2,11,100
+12,+ fuel and USD,11.0,11,11
+12,Food inflation only,11.0,11,11

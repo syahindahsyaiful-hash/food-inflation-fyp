@@ -1,0 +1,6 @@
+# Packages needed to run the dashboard (versions from the project environment, Python 3.13.2).
+# The full research environment (training, cleaning, testing) is in requirements.txt.
+streamlit==1.65.0
+pandas==3.0.6
+plotly==7.1.0
+numpy==2.5.3

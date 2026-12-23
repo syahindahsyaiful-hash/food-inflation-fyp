@@ -1,0 +1,93 @@
+FINAL TEST started 2026-10-09 17:22:03
+Design file: outputs/FINAL_DESIGN.md, SHA-256 fc9c649a35c63d169634ad3e9b41a20508d1998fb9dc64bc79725125a598c933
+Data file:   data/clean/merged_all_monthly.csv, SHA-256 0f0960cfa89f919df098bcd3eadccfb6c86395db4aafb848708664ab080cbb48
+Settings: LSTM(64) -> Dropout(0.2) -> Dense(1), Adam lr 0.001, MSE, batch 8, max 100 epochs, patience 10, look-back 12, seeds [0, 1, 2, 3, 4], horizons [1, 3, 6, 9, 12]
+  primary      + FAO and PPI              ['food_yoy', 'fao_all', 'fao_cereals', 'fao_oils', 'ppi_crop_animal_12m', 'ppi_fishing_12m', 'ppi_food_mfg_12m', 'ppi_refined_petrol_12m']
+  comparison   Food inflation only        ['food_yoy']
+  comparison   + FAO                      ['food_yoy', 'fao_all', 'fao_cereals', 'fao_oils']
+  comparison   + PPI (12-month changes)   ['food_yoy', 'ppi_crop_animal_12m', 'ppi_fishing_12m', 'ppi_food_mfg_12m', 'ppi_refined_petrol_12m']
+  also tested  + fuel and USD             ['food_yoy', 'ron95_mean', 'ron97_mean', 'diesel_mean', 'usd_mean', 'ron95_pct', 'ron97_pct', 'diesel_pct', 'usd_pct']
+
+Loaded 113 months: training 2017-04 to 2024-09 (90), test 2024-10 to 2026-08 (23)
+
+Same as last value on the test months
+  h1 : MAE 0.170  RMSE 0.249  MAPE 9.4%  (23 forecasts)
+    check h1 MAE: 0.170 vs reference 0.17 (tolerance 0.03) -> pass
+    check h1 RMSE: 0.249 vs reference 0.249 (tolerance 0.03) -> pass
+    check h1 MAPE: 9.385 vs reference 9.4 (round(MAPE, 1) == 9.4) -> pass
+  h3 : MAE 0.378  RMSE 0.470  MAPE 20.3%  (23 forecasts)
+  h6 : MAE 0.548  RMSE 0.611  MAPE 30.3%  (23 forecasts)
+  h9 : MAE 0.665  RMSE 0.701  MAPE 39.0%  (23 forecasts)
+  h12: MAE 0.648  RMSE 0.772  MAPE 40.6%  (23 forecasts)
+
+5 horizons x 5 input sets x 5 seeds = 125 runs
+[run   5/125,   0.5 min] h1  + FAO and PPI              MAE 0.215 +- 0.011
+[run  10/125,   0.9 min] h1  Food inflation only        MAE 0.178 +- 0.010
+[run  15/125,   1.3 min] h1  + FAO                      MAE 0.223 +- 0.026
+[run  20/125,   1.7 min] h1  + PPI (12-month changes)   MAE 0.199 +- 0.011
+[run  25/125,   2.2 min] h1  + fuel and USD             MAE 0.190 +- 0.009
+[run  30/125,   2.9 min] h3  + FAO and PPI              MAE 0.478 +- 0.082
+[run  35/125,   3.5 min] h3  Food inflation only        MAE 0.441 +- 0.034
+[run  40/125,   3.9 min] h3  + FAO                      MAE 0.694 +- 0.096
+[run  45/125,   4.5 min] h3  + PPI (12-month changes)   MAE 0.520 +- 0.039
+[run  50/125,   4.9 min] h3  + fuel and USD             MAE 0.478 +- 0.055
+[run  55/125,   5.9 min] h6  + FAO and PPI              MAE 0.866 +- 0.095
+[run  60/125,   6.6 min] h6  Food inflation only        MAE 0.745 +- 0.015
+[run  65/125,   7.6 min] h6  + FAO                      MAE 1.401 +- 0.138
+[run  70/125,   8.7 min] h6  + PPI (12-month changes)   MAE 0.734 +- 0.056
+[run  75/125,   9.3 min] h6  + fuel and USD             MAE 0.824 +- 0.084
+[run  80/125,  10.4 min] h9  + FAO and PPI              MAE 1.189 +- 0.282
+[run  85/125,  10.9 min] h9  Food inflation only        MAE 0.663 +- 0.005
+[run  90/125,  11.3 min] h9  + FAO                      MAE 0.677 +- 0.019
+[run  95/125,  12.4 min] h9  + PPI (12-month changes)   MAE 1.043 +- 0.059
+[run 100/125,  13.0 min] h9  + fuel and USD             MAE 1.711 +- 0.284
+[run 105/125,  13.6 min] h12 + FAO and PPI              MAE 0.772 +- 0.073
+[run 110/125,  14.0 min] h12 Food inflation only        MAE 0.664 +- 0.016
+[run 115/125,  14.4 min] h12 + FAO                      MAE 0.762 +- 0.092
+[run 120/125,  15.4 min] h12 + PPI (12-month changes)   MAE 1.317 +- 0.332
+[run 125/125,  15.8 min] h12 + fuel and USD             MAE 0.932 +- 0.100
+
+FINAL TEST RESULTS (23 test months, Oct 2024 - Aug 2026, real % units, mean +- std over 5 seeds)
+
+  1 month(s) ahead
+    reference    Same as last value         MAE 0.170 +- 0.000  RMSE 0.249 +- 0.000  MAPE 9.4% +- 0.0
+    primary      + FAO and PPI              MAE 0.215 +- 0.011  RMSE 0.281 +- 0.009  MAPE 12.3% +- 0.8
+    comparison   Food inflation only        MAE 0.178 +- 0.010  RMSE 0.251 +- 0.009  MAPE 9.9% +- 0.6
+    comparison   + FAO                      MAE 0.223 +- 0.026  RMSE 0.286 +- 0.021  MAPE 12.9% +- 1.7
+    comparison   + PPI (12-month changes)   MAE 0.199 +- 0.011  RMSE 0.271 +- 0.009  MAPE 11.2% +- 0.6
+    also tested  + fuel and USD             MAE 0.190 +- 0.009  RMSE 0.267 +- 0.009  MAPE 10.7% +- 0.7
+
+  3 month(s) ahead
+    reference    Same as last value         MAE 0.378 +- 0.000  RMSE 0.470 +- 0.000  MAPE 20.3% +- 0.0
+    primary      + FAO and PPI              MAE 0.478 +- 0.082  RMSE 0.559 +- 0.074  MAPE 27.1% +- 5.6
+    comparison   Food inflation only        MAE 0.441 +- 0.034  RMSE 0.509 +- 0.028  MAPE 24.2% +- 2.2
+    comparison   + FAO                      MAE 0.694 +- 0.096  RMSE 0.741 +- 0.092  MAPE 40.4% +- 6.1
+    comparison   + PPI (12-month changes)   MAE 0.520 +- 0.039  RMSE 0.602 +- 0.034  MAPE 29.7% +- 2.3
+    also tested  + fuel and USD             MAE 0.478 +- 0.055  RMSE 0.588 +- 0.032  MAPE 26.3% +- 4.0
+
+  6 month(s) ahead
+    reference    Same as last value         MAE 0.548 +- 0.000  RMSE 0.611 +- 0.000  MAPE 30.3% +- 0.0
+    primary      + FAO and PPI              MAE 0.866 +- 0.095  RMSE 0.946 +- 0.116  MAPE 53.2% +- 7.3
+    comparison   Food inflation only        MAE 0.745 +- 0.015  RMSE 0.802 +- 0.016  MAPE 42.6% +- 1.0
+    comparison   + FAO                      MAE 1.401 +- 0.138  RMSE 1.564 +- 0.161  MAPE 87.0% +- 9.0
+    comparison   + PPI (12-month changes)   MAE 0.734 +- 0.056  RMSE 0.801 +- 0.055  MAPE 44.4% +- 4.0
+    also tested  + fuel and USD             MAE 0.824 +- 0.084  RMSE 0.988 +- 0.035  MAPE 43.7% +- 6.8
+
+  9 month(s) ahead
+    reference    Same as last value         MAE 0.665 +- 0.000  RMSE 0.701 +- 0.000  MAPE 39.0% +- 0.0
+    primary      + FAO and PPI              MAE 1.189 +- 0.282  RMSE 1.406 +- 0.370  MAPE 77.0% +- 19.8
+    comparison   Food inflation only        MAE 0.663 +- 0.005  RMSE 0.709 +- 0.012  MAPE 39.4% +- 0.8
+    comparison   + FAO                      MAE 0.677 +- 0.019  RMSE 0.762 +- 0.058  MAPE 41.6% +- 2.3
+    comparison   + PPI (12-month changes)   MAE 1.043 +- 0.059  RMSE 1.208 +- 0.037  MAPE 66.8% +- 2.0
+    also tested  + fuel and USD             MAE 1.711 +- 0.284  RMSE 1.951 +- 0.221  MAPE 85.6% +- 14.9
+
+  12 month(s) ahead
+    reference    Same as last value         MAE 0.648 +- 0.000  RMSE 0.772 +- 0.000  MAPE 40.6% +- 0.0
+    primary      + FAO and PPI              MAE 0.772 +- 0.073  RMSE 0.992 +- 0.086  MAPE 50.8% +- 4.6
+    comparison   Food inflation only        MAE 0.664 +- 0.016  RMSE 0.843 +- 0.042  MAPE 43.1% +- 1.6
+    comparison   + FAO                      MAE 0.762 +- 0.092  RMSE 0.975 +- 0.115  MAPE 50.0% +- 6.1
+    comparison   + PPI (12-month changes)   MAE 1.317 +- 0.332  RMSE 1.600 +- 0.381  MAPE 84.3% +- 21.0
+    also tested  + fuel and USD             MAE 0.932 +- 0.100  RMSE 1.167 +- 0.091  MAPE 61.1% +- 5.7
+
+Saved outputs/final_test_results.csv, final_test_per_seed.csv, final_test_predictions.csv
+FINAL TEST finished 2026-10-09 17:38:20. These results are final: nothing may be tuned now.

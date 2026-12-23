@@ -1,0 +1,32 @@
+FUTURE FORECAST started 2026-10-09 20:11:38
+This is a SEPARATE step AFTER the final test. It does not change, re-run or replace any test result.
+It retrains the frozen primary model on all 113 months (allowed by the Dashboard rules in CLAUDE.md,
+because the final test is already finished and locked) and forecasts beyond Aug 2026 for the dashboard.
+
+Fingerprints BEFORE:
+  final_test.lock              0274b347c74f482d7be53a04c8b71630df73115dbc0cd09a5a54770f119973cf
+  final_test_results.csv       56e2d4b18e037bf742fd997012c5030c43467ca62c6ad943daa02aea36e22e0a
+  final_test_predictions.csv   94081fae7ebe7ca5c21520a54bb3ed267856222b6590730b6fe8b9392b8eaf7c
+  final_test_per_seed.csv      cb4cd57f06ab769ef3b95ffe925d9516d78e72ecdc881f8cc69d3088fa0dd8a0
+  final_test_log.txt           fc1205e143162acc7241b25d4224741d1d00095eb36f81cbb5c451c9497db8e7
+  FINAL_DESIGN.md              fc9c649a35c63d169634ad3e9b41a20508d1998fb9dc64bc79725125a598c933
+
+Data: 113 months, 2017-04 to 2026-08. Last known food_yoy (2026-08) = 1.9
+Model: + FAO and PPI ['food_yoy', 'fao_all', 'fao_cereals', 'fao_oils', 'ppi_crop_animal_12m', 'ppi_fishing_12m', 'ppi_food_mfg_12m', 'ppi_refined_petrol_12m']
+Settings: LSTM(64) -> Dropout(0.2) -> Dense(1), Adam lr 0.001, MSE, batch 8, max 100 epochs, patience 10, look-back 12, last 15 sequences for early stopping, seeds [0, 1, 2, 3, 4]
+  h1  -> 2026-09: forecast 2.03 +- 0.09 (same as last value 1.90, change +0.13, test MAE 0.215 -> Stable)
+  h3  -> 2026-11: forecast 2.04 +- 0.29 (same as last value 1.90, change +0.14, test MAE 0.478 -> Stable)
+  h6  -> 2027-02: forecast 2.07 +- 0.14 (same as last value 1.90, change +0.17, test MAE 0.866 -> Stable)
+  h9  -> 2027-05: forecast 2.21 +- 0.14 (same as last value 1.90, change +0.31, test MAE 1.189 -> Stable)
+  h12 -> 2027-08: forecast 2.12 +- 0.14 (same as last value 1.90, change +0.22, test MAE 0.772 -> Stable)
+
+Fingerprints AFTER:
+  final_test.lock              0274b347c74f482d7be53a04c8b71630df73115dbc0cd09a5a54770f119973cf  unchanged
+  final_test_results.csv       56e2d4b18e037bf742fd997012c5030c43467ca62c6ad943daa02aea36e22e0a  unchanged
+  final_test_predictions.csv   94081fae7ebe7ca5c21520a54bb3ed267856222b6590730b6fe8b9392b8eaf7c  unchanged
+  final_test_per_seed.csv      cb4cd57f06ab769ef3b95ffe925d9516d78e72ecdc881f8cc69d3088fa0dd8a0  unchanged
+  final_test_log.txt           fc1205e143162acc7241b25d4224741d1d00095eb36f81cbb5c451c9497db8e7  unchanged
+  FINAL_DESIGN.md              fc9c649a35c63d169634ad3e9b41a20508d1998fb9dc64bc79725125a598c933  unchanged
+All protected files unchanged.
+Saved outputs/future_forecasts.csv and outputs/future_forecasts_per_seed.csv
+FUTURE FORECAST finished 2026-10-09 20:13:48

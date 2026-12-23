@@ -1,0 +1,18 @@
+# Streamlit settings for the dashboard. Colours follow docs/dashboard_design_spec.md (dark is default;
+# the Light theme is applied by src/dashboard_theme.py when the user switches).
+[theme]
+base = "dark"
+primaryColor = "#3DBE8D"
+backgroundColor = "#0E1620"
+secondaryBackgroundColor = "#16212D"
+textColor = "#E8EEF4"
+
+[server]
+headless = true
+runOnSave = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"

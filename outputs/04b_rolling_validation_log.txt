@@ -1,0 +1,330 @@
+Training data: 90 months, 2017-04 to 2024-09
+Same-as-last values match 03_baseline.py for horizons 3, 6, 9, 12 (asserted).
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1791296721.892165   24000 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1791296726.909112   24000 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+
+3 windows x 5 horizons x 8 input sets x 5 seeds = 600 training runs
+
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+WARNING:tensorflow:From C:\Users\GO2 SOLUTIONS\venvs\food-inflation-fyp\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+WARNING:tensorflow:5 out of the last 5 calls to <function TensorFlowTrainer.make_predict_function.<locals>.one_step_on_data_distributed at 0x000001F08785EA20> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+[run   5/600,   0.4 min, ~  51 min left] window 1 h1  Food inflation only          MAE seeds 0-4 0.492 (seeds 0-2 0.496)
+WARNING:tensorflow:6 out of the last 6 calls to <function TensorFlowTrainer.make_predict_function.<locals>.one_step_on_data_distributed at 0x000001F088CAA020> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+[run  10/600,   1.0 min, ~  56 min left] window 1 h1  + fuel and USD               MAE seeds 0-4 0.441 (seeds 0-2 0.437)
+[run  15/600,   1.7 min, ~  68 min left] window 1 h1  + FAO (all, cereals, oils)   MAE seeds 0-4 0.334 (seeds 0-2 0.332)
+[run  20/600,   2.6 min, ~  74 min left] window 1 h1  + PPI 12-month changes       MAE seeds 0-4 0.375 (seeds 0-2 0.373)
+[run  25/600,   3.4 min, ~  78 min left] window 1 h1  + PPI food (crop, food mfg)  MAE seeds 0-4 0.330 (seeds 0-2 0.329)
+[run  30/600,   4.0 min, ~  76 min left] window 1 h1  + FAO and PPI                MAE seeds 0-4 0.336 (seeds 0-2 0.335)
+[run  35/600,   4.8 min, ~  77 min left] window 1 h1  + FAO and PPI small          MAE seeds 0-4 0.334 (seeds 0-2 0.333)
+[run  40/600,   5.3 min, ~  75 min left] window 1 h1  + all four factors           MAE seeds 0-4 0.334 (seeds 0-2 0.338)
+[run  45/600,   5.7 min, ~  70 min left] window 1 h3  Food inflation only          MAE seeds 0-4 1.433 (seeds 0-2 1.417)
+[run  50/600,   6.1 min, ~  67 min left] window 1 h3  + fuel and USD               MAE seeds 0-4 1.422 (seeds 0-2 1.398)
+[run  55/600,   6.7 min, ~  66 min left] window 1 h3  + FAO (all, cereals, oils)   MAE seeds 0-4 0.928 (seeds 0-2 0.940)
+[run  60/600,   7.0 min, ~  63 min left] window 1 h3  + PPI 12-month changes       MAE seeds 0-4 1.418 (seeds 0-2 1.394)
+[run  65/600,   7.4 min, ~  61 min left] window 1 h3  + PPI food (crop, food mfg)  MAE seeds 0-4 1.292 (seeds 0-2 1.460)
+[run  70/600,   8.0 min, ~  61 min left] window 1 h3  + FAO and PPI                MAE seeds 0-4 0.960 (seeds 0-2 1.000)
+[run  75/600,   8.5 min, ~  59 min left] window 1 h3  + FAO and PPI small          MAE seeds 0-4 1.173 (seeds 0-2 1.288)
+[run  80/600,   8.9 min, ~  58 min left] window 1 h3  + all four factors           MAE seeds 0-4 1.346 (seeds 0-2 1.455)
+[run  85/600,   9.3 min, ~  56 min left] window 1 h6  Food inflation only          MAE seeds 0-4 2.305 (seeds 0-2 2.294)
+[run  90/600,   9.8 min, ~  56 min left] window 1 h6  + fuel and USD               MAE seeds 0-4 2.224 (seeds 0-2 2.215)
+[run  95/600,  10.5 min, ~  56 min left] window 1 h6  + FAO (all, cereals, oils)   MAE seeds 0-4 1.425 (seeds 0-2 1.362)
+[run 100/600,  11.1 min, ~  56 min left] window 1 h6  + PPI 12-month changes       MAE seeds 0-4 1.968 (seeds 0-2 1.929)
+[run 105/600,  11.7 min, ~  55 min left] window 1 h6  + PPI food (crop, food mfg)  MAE seeds 0-4 1.407 (seeds 0-2 1.391)
+[run 110/600,  12.4 min, ~  55 min left] window 1 h6  + FAO and PPI                MAE seeds 0-4 0.931 (seeds 0-2 0.991)
+[run 115/600,  13.1 min, ~  55 min left] window 1 h6  + FAO and PPI small          MAE seeds 0-4 1.419 (seeds 0-2 1.576)
+[run 120/600,  13.9 min, ~  55 min left] window 1 h6  + all four factors           MAE seeds 0-4 1.000 (seeds 0-2 1.145)
+[run 125/600,  14.6 min, ~  55 min left] window 1 h9  Food inflation only          MAE seeds 0-4 2.618 (seeds 0-2 2.626)
+[run 130/600,  15.0 min, ~  54 min left] window 1 h9  + fuel and USD               MAE seeds 0-4 2.661 (seeds 0-2 2.611)
+[run 135/600,  15.6 min, ~  54 min left] window 1 h9  + FAO (all, cereals, oils)   MAE seeds 0-4 1.231 (seeds 0-2 1.178)
+[run 140/600,  16.2 min, ~  53 min left] window 1 h9  + PPI 12-month changes       MAE seeds 0-4 2.343 (seeds 0-2 2.300)
+[run 145/600,  16.8 min, ~  53 min left] window 1 h9  + PPI food (crop, food mfg)  MAE seeds 0-4 1.877 (seeds 0-2 1.900)
+[run 150/600,  17.5 min, ~  53 min left] window 1 h9  + FAO and PPI                MAE seeds 0-4 1.078 (seeds 0-2 1.118)
+[run 155/600,  18.3 min, ~  53 min left] window 1 h9  + FAO and PPI small          MAE seeds 0-4 1.925 (seeds 0-2 1.878)
+[run 160/600,  19.0 min, ~  52 min left] window 1 h9  + all four factors           MAE seeds 0-4 1.306 (seeds 0-2 1.453)
+[run 165/600,  19.5 min, ~  51 min left] window 1 h12 Food inflation only          MAE seeds 0-4 3.050 (seeds 0-2 3.052)
+[run 170/600,  19.9 min, ~  50 min left] window 1 h12 + fuel and USD               MAE seeds 0-4 3.015 (seeds 0-2 3.022)
+[run 175/600,  20.6 min, ~  50 min left] window 1 h12 + FAO (all, cereals, oils)   MAE seeds 0-4 2.322 (seeds 0-2 2.300)
+[run 180/600,  21.5 min, ~  50 min left] window 1 h12 + PPI 12-month changes       MAE seeds 0-4 2.948 (seeds 0-2 2.944)
+[run 185/600,  22.3 min, ~  50 min left] window 1 h12 + PPI food (crop, food mfg)  MAE seeds 0-4 2.715 (seeds 0-2 2.712)
+[run 190/600,  23.2 min, ~  50 min left] window 1 h12 + FAO and PPI                MAE seeds 0-4 1.971 (seeds 0-2 2.016)
+[run 195/600,  23.9 min, ~  50 min left] window 1 h12 + FAO and PPI small          MAE seeds 0-4 2.925 (seeds 0-2 2.926)
+[run 200/600,  24.9 min, ~  50 min left] window 1 h12 + all four factors           MAE seeds 0-4 2.195 (seeds 0-2 2.286)
+[run 205/600,  25.7 min, ~  50 min left] window 2 h1  Food inflation only          MAE seeds 0-4 0.351 (seeds 0-2 0.357)
+[run 210/600,  26.4 min, ~  49 min left] window 2 h1  + fuel and USD               MAE seeds 0-4 0.372 (seeds 0-2 0.379)
+[run 215/600,  27.1 min, ~  49 min left] window 2 h1  + FAO (all, cereals, oils)   MAE seeds 0-4 0.319 (seeds 0-2 0.321)
+[run 220/600,  27.8 min, ~  48 min left] window 2 h1  + PPI 12-month changes       MAE seeds 0-4 0.264 (seeds 0-2 0.258)
+[run 225/600,  28.7 min, ~  48 min left] window 2 h1  + PPI food (crop, food mfg)  MAE seeds 0-4 0.268 (seeds 0-2 0.284)
+[run 230/600,  29.5 min, ~  47 min left] window 2 h1  + FAO and PPI                MAE seeds 0-4 0.361 (seeds 0-2 0.376)
+[run 235/600,  30.4 min, ~  47 min left] window 2 h1  + FAO and PPI small          MAE seeds 0-4 0.290 (seeds 0-2 0.319)
+[run 240/600,  31.2 min, ~  47 min left] window 2 h1  + all four factors           MAE seeds 0-4 0.362 (seeds 0-2 0.386)
+[run 245/600,  31.9 min, ~  46 min left] window 2 h3  Food inflation only          MAE seeds 0-4 0.736 (seeds 0-2 0.751)
+[run 250/600,  32.6 min, ~  46 min left] window 2 h3  + fuel and USD               MAE seeds 0-4 0.768 (seeds 0-2 0.785)
+[run 255/600,  33.5 min, ~  45 min left] window 2 h3  + FAO (all, cereals, oils)   MAE seeds 0-4 0.770 (seeds 0-2 0.809)
+[run 260/600,  34.1 min, ~  45 min left] window 2 h3  + PPI 12-month changes       MAE seeds 0-4 0.753 (seeds 0-2 0.774)
+[run 265/600,  34.8 min, ~  44 min left] window 2 h3  + PPI food (crop, food mfg)  MAE seeds 0-4 0.739 (seeds 0-2 0.761)
+[run 270/600,  35.5 min, ~  43 min left] window 2 h3  + FAO and PPI                MAE seeds 0-4 0.770 (seeds 0-2 0.803)
+[run 275/600,  36.2 min, ~  43 min left] window 2 h3  + FAO and PPI small          MAE seeds 0-4 0.741 (seeds 0-2 0.759)
+[run 280/600,  37.1 min, ~  42 min left] window 2 h3  + all four factors           MAE seeds 0-4 0.787 (seeds 0-2 0.803)
+[run 285/600,  37.8 min, ~  42 min left] window 2 h6  Food inflation only          MAE seeds 0-4 1.550 (seeds 0-2 1.563)
+[run 290/600,  38.6 min, ~  41 min left] window 2 h6  + fuel and USD               MAE seeds 0-4 1.622 (seeds 0-2 1.648)
+[run 295/600,  39.3 min, ~  41 min left] window 2 h6  + FAO (all, cereals, oils)   MAE seeds 0-4 1.609 (seeds 0-2 1.648)
+[run 300/600,  40.0 min, ~  40 min left] window 2 h6  + PPI 12-month changes       MAE seeds 0-4 1.570 (seeds 0-2 1.593)
+[run 305/600,  40.8 min, ~  39 min left] window 2 h6  + PPI food (crop, food mfg)  MAE seeds 0-4 1.564 (seeds 0-2 1.594)
+[run 310/600,  41.6 min, ~  39 min left] window 2 h6  + FAO and PPI                MAE seeds 0-4 1.619 (seeds 0-2 1.656)
+[run 315/600,  42.4 min, ~  38 min left] window 2 h6  + FAO and PPI small          MAE seeds 0-4 1.561 (seeds 0-2 1.582)
+[run 320/600,  43.2 min, ~  38 min left] window 2 h6  + all four factors           MAE seeds 0-4 1.662 (seeds 0-2 1.685)
+[run 325/600,  43.9 min, ~  37 min left] window 2 h9  Food inflation only          MAE seeds 0-4 2.316 (seeds 0-2 2.328)
+[run 330/600,  44.8 min, ~  37 min left] window 2 h9  + fuel and USD               MAE seeds 0-4 2.182 (seeds 0-2 2.323)
+[run 335/600,  45.6 min, ~  36 min left] window 2 h9  + FAO (all, cereals, oils)   MAE seeds 0-4 2.334 (seeds 0-2 2.342)
+[run 340/600,  46.8 min, ~  36 min left] window 2 h9  + PPI 12-month changes       MAE seeds 0-4 1.461 (seeds 0-2 1.327)
+[run 345/600,  47.6 min, ~  35 min left] window 2 h9  + PPI food (crop, food mfg)  MAE seeds 0-4 2.319 (seeds 0-2 2.335)
+[run 350/600,  48.5 min, ~  35 min left] window 2 h9  + FAO and PPI                MAE seeds 0-4 2.339 (seeds 0-2 2.352)
+[run 355/600,  49.3 min, ~  34 min left] window 2 h9  + FAO and PPI small          MAE seeds 0-4 2.296 (seeds 0-2 2.305)
+[run 360/600,  50.1 min, ~  33 min left] window 2 h9  + all four factors           MAE seeds 0-4 2.318 (seeds 0-2 2.345)
+[run 365/600,  52.2 min, ~  34 min left] window 2 h12 Food inflation only          MAE seeds 0-4 2.163 (seeds 0-2 2.193)
+[run 370/600,  53.6 min, ~  33 min left] window 2 h12 + fuel and USD               MAE seeds 0-4 1.574 (seeds 0-2 1.584)
+[run 375/600,  54.4 min, ~  33 min left] window 2 h12 + FAO (all, cereals, oils)   MAE seeds 0-4 2.823 (seeds 0-2 2.820)
+[run 380/600,  56.2 min, ~  33 min left] window 2 h12 + PPI 12-month changes       MAE seeds 0-4 1.417 (seeds 0-2 1.460)
+[run 385/600,  57.1 min, ~  32 min left] window 2 h12 + PPI food (crop, food mfg)  MAE seeds 0-4 2.792 (seeds 0-2 2.797)
+[run 390/600,  57.9 min, ~  31 min left] window 2 h12 + FAO and PPI                MAE seeds 0-4 2.686 (seeds 0-2 2.682)
+[run 395/600,  58.7 min, ~  30 min left] window 2 h12 + FAO and PPI small          MAE seeds 0-4 2.663 (seeds 0-2 2.677)
+[run 400/600,  59.7 min, ~  30 min left] window 2 h12 + all four factors           MAE seeds 0-4 2.664 (seeds 0-2 2.663)
+[run 405/600,  61.0 min, ~  29 min left] window 3 h1  Food inflation only          MAE seeds 0-4 0.181 (seeds 0-2 0.182)
+[run 410/600,  62.1 min, ~  29 min left] window 3 h1  + fuel and USD               MAE seeds 0-4 0.181 (seeds 0-2 0.184)
+[run 415/600,  63.1 min, ~  28 min left] window 3 h1  + FAO (all, cereals, oils)   MAE seeds 0-4 0.190 (seeds 0-2 0.190)
+[run 420/600,  64.2 min, ~  28 min left] window 3 h1  + PPI 12-month changes       MAE seeds 0-4 0.181 (seeds 0-2 0.183)
+[run 425/600,  65.2 min, ~  27 min left] window 3 h1  + PPI food (crop, food mfg)  MAE seeds 0-4 0.204 (seeds 0-2 0.204)
+[run 430/600,  66.3 min, ~  26 min left] window 3 h1  + FAO and PPI                MAE seeds 0-4 0.180 (seeds 0-2 0.179)
+[run 435/600,  67.2 min, ~  26 min left] window 3 h1  + FAO and PPI small          MAE seeds 0-4 0.183 (seeds 0-2 0.181)
+[run 440/600,  68.6 min, ~  25 min left] window 3 h1  + all four factors           MAE seeds 0-4 0.200 (seeds 0-2 0.200)
+[run 445/600,  69.5 min, ~  24 min left] window 3 h3  Food inflation only          MAE seeds 0-4 0.384 (seeds 0-2 0.391)
+[run 450/600,  70.5 min, ~  23 min left] window 3 h3  + fuel and USD               MAE seeds 0-4 0.370 (seeds 0-2 0.372)
+[run 455/600,  71.6 min, ~  23 min left] window 3 h3  + FAO (all, cereals, oils)   MAE seeds 0-4 0.394 (seeds 0-2 0.393)
+[run 460/600,  72.6 min, ~  22 min left] window 3 h3  + PPI 12-month changes       MAE seeds 0-4 0.374 (seeds 0-2 0.373)
+[run 465/600,  73.5 min, ~  21 min left] window 3 h3  + PPI food (crop, food mfg)  MAE seeds 0-4 0.388 (seeds 0-2 0.391)
+[run 470/600,  74.8 min, ~  21 min left] window 3 h3  + FAO and PPI                MAE seeds 0-4 0.364 (seeds 0-2 0.359)
+[run 475/600,  75.9 min, ~  20 min left] window 3 h3  + FAO and PPI small          MAE seeds 0-4 0.380 (seeds 0-2 0.373)
+[run 480/600,  76.9 min, ~  19 min left] window 3 h3  + all four factors           MAE seeds 0-4 0.400 (seeds 0-2 0.397)
+[run 485/600,  78.0 min, ~  18 min left] window 3 h6  Food inflation only          MAE seeds 0-4 0.540 (seeds 0-2 0.550)
+[run 490/600,  79.0 min, ~  18 min left] window 3 h6  + fuel and USD               MAE seeds 0-4 0.678 (seeds 0-2 0.646)
+[run 495/600,  80.8 min, ~  17 min left] window 3 h6  + FAO (all, cereals, oils)   MAE seeds 0-4 0.336 (seeds 0-2 0.394)
+[run 500/600,  82.6 min, ~  17 min left] window 3 h6  + PPI 12-month changes       MAE seeds 0-4 0.220 (seeds 0-2 0.221)
+[run 505/600,  83.7 min, ~  16 min left] window 3 h6  + PPI food (crop, food mfg)  MAE seeds 0-4 0.537 (seeds 0-2 0.514)
+[run 510/600,  85.2 min, ~  15 min left] window 3 h6  + FAO and PPI                MAE seeds 0-4 0.375 (seeds 0-2 0.370)
+[run 515/600,  86.7 min, ~  14 min left] window 3 h6  + FAO and PPI small          MAE seeds 0-4 0.475 (seeds 0-2 0.473)
+[run 520/600,  87.6 min, ~  13 min left] window 3 h6  + all four factors           MAE seeds 0-4 0.789 (seeds 0-2 0.787)
+[run 525/600,  88.5 min, ~  13 min left] window 3 h9  Food inflation only          MAE seeds 0-4 0.948 (seeds 0-2 0.947)
+[run 530/600,  89.7 min, ~  12 min left] window 3 h9  + fuel and USD               MAE seeds 0-4 0.969 (seeds 0-2 0.936)
+[run 535/600,  91.1 min, ~  11 min left] window 3 h9  + FAO (all, cereals, oils)   MAE seeds 0-4 0.696 (seeds 0-2 0.759)
+[run 540/600,  92.5 min, ~  10 min left] window 3 h9  + PPI 12-month changes       MAE seeds 0-4 0.429 (seeds 0-2 0.423)
+[run 545/600,  94.1 min, ~   9 min left] window 3 h9  + PPI food (crop, food mfg)  MAE seeds 0-4 0.657 (seeds 0-2 0.697)
+[run 550/600,  95.8 min, ~   9 min left] window 3 h9  + FAO and PPI                MAE seeds 0-4 0.465 (seeds 0-2 0.471)
+[run 555/600,  97.4 min, ~   8 min left] window 3 h9  + FAO and PPI small          MAE seeds 0-4 0.566 (seeds 0-2 0.541)
+[run 560/600,  98.7 min, ~   7 min left] window 3 h9  + all four factors           MAE seeds 0-4 0.961 (seeds 0-2 0.974)
+[run 565/600, 100.1 min, ~   6 min left] window 3 h12 Food inflation only          MAE seeds 0-4 1.388 (seeds 0-2 1.391)
+[run 570/600, 101.5 min, ~   5 min left] window 3 h12 + fuel and USD               MAE seeds 0-4 1.066 (seeds 0-2 1.063)
+[run 575/600, 102.7 min, ~   4 min left] window 3 h12 + FAO (all, cereals, oils)   MAE seeds 0-4 2.798 (seeds 0-2 1.825)
+[run 580/600, 104.5 min, ~   4 min left] window 3 h12 + PPI 12-month changes       MAE seeds 0-4 1.330 (seeds 0-2 1.223)
+[run 585/600, 106.0 min, ~   3 min left] window 3 h12 + PPI food (crop, food mfg)  MAE seeds 0-4 1.298 (seeds 0-2 1.663)
+[run 590/600, 107.2 min, ~   2 min left] window 3 h12 + FAO and PPI                MAE seeds 0-4 0.742 (seeds 0-2 0.936)
+[run 595/600, 108.5 min, ~   1 min left] window 3 h12 + FAO and PPI small          MAE seeds 0-4 0.615 (seeds 0-2 0.690)
+[run 600/600, 109.6 min, ~   0 min left] window 3 h12 + all four factors           MAE seeds 0-4 0.769 (seeds 0-2 0.771)
+
+Number of training sequences per window (each window has 12 window sequences)
+window          window1  window2  window3
+horizon_months                           
+1                    42       54       66
+3                    40       52       64
+6                    37       49       61
+9                    34       46       58
+12                   31       43       55
+
+Rolling validation MAE (real % units), mean over seeds 0-4
+ horizon_months                      inputs  window1  window2  window3  average
+              1         Food inflation only    0.492    0.351    0.181    0.341
+              1              + fuel and USD    0.441    0.372    0.181    0.331
+              1  + FAO (all, cereals, oils)    0.334    0.319    0.190    0.281
+              1      + PPI 12-month changes    0.375    0.264    0.181    0.273
+              1 + PPI food (crop, food mfg)    0.330    0.268    0.204    0.267
+              1               + FAO and PPI    0.336    0.361    0.180    0.293
+              1         + FAO and PPI small    0.334    0.290    0.183    0.269
+              1          + all four factors    0.334    0.362    0.200    0.299
+              1          Same as last value    0.475    0.375    0.275    0.375
+              3         Food inflation only    1.433    0.736    0.384    0.851
+              3              + fuel and USD    1.422    0.768    0.370    0.853
+              3  + FAO (all, cereals, oils)    0.928    0.770    0.394    0.698
+              3      + PPI 12-month changes    1.418    0.753    0.374    0.848
+              3 + PPI food (crop, food mfg)    1.292    0.739    0.388    0.807
+              3               + FAO and PPI    0.960    0.770    0.364    0.698
+              3         + FAO and PPI small    1.173    0.741    0.380    0.765
+              3          + all four factors    1.346    0.787    0.400    0.844
+              3          Same as last value    1.375    0.775    0.683    0.944
+              6         Food inflation only    2.305    1.550    0.540    1.465
+              6              + fuel and USD    2.224    1.622    0.678    1.508
+              6  + FAO (all, cereals, oils)    1.425    1.609    0.336    1.123
+              6      + PPI 12-month changes    1.968    1.570    0.220    1.253
+              6 + PPI food (crop, food mfg)    1.407    1.564    0.537    1.169
+              6               + FAO and PPI    0.931    1.619    0.375    0.975
+              6         + FAO and PPI small    1.419    1.561    0.475    1.151
+              6          + all four factors    1.000    1.662    0.789    1.150
+              6          Same as last value    2.267    1.567    1.558    1.797
+              9         Food inflation only    2.618    2.316    0.948    1.961
+              9              + fuel and USD    2.661    2.182    0.969    1.937
+              9  + FAO (all, cereals, oils)    1.231    2.334    0.696    1.420
+              9      + PPI 12-month changes    2.343    1.461    0.429    1.411
+              9 + PPI food (crop, food mfg)    1.877    2.319    0.657    1.618
+              9               + FAO and PPI    1.078    2.339    0.465    1.294
+              9         + FAO and PPI small    1.925    2.296    0.566    1.596
+              9          + all four factors    1.306    2.318    0.961    1.528
+              9          Same as last value    2.842    2.325    2.808    2.658
+             12         Food inflation only    3.050    2.163    1.388    2.201
+             12              + fuel and USD    3.015    1.574    1.066    1.885
+             12  + FAO (all, cereals, oils)    2.322    2.823    2.798    2.648
+             12      + PPI 12-month changes    2.948    1.417    1.330    1.898
+             12 + PPI food (crop, food mfg)    2.715    2.792    1.298    2.268
+             12               + FAO and PPI    1.971    2.686    0.742    1.800
+             12         + FAO and PPI small    2.925    2.663    0.615    2.068
+             12          + all four factors    2.195    2.664    0.769    1.876
+             12          Same as last value    3.133    2.958    3.867    3.319
+
+Check against Colab (seeds 0-2, tolerance 0.03)
+ horizon_months                      inputs    cell  mine_seeds_0_2  colab  difference result
+              3         Food inflation only window1           1.417  1.417         0.0   pass
+              3         Food inflation only window2           0.751  0.751         0.0   pass
+              3         Food inflation only window3           0.391  0.391         0.0   pass
+              3         Food inflation only average           0.853  0.853         0.0   pass
+              3              + fuel and USD window1           1.398  1.398         0.0   pass
+              3              + fuel and USD window2           0.785  0.785         0.0   pass
+              3              + fuel and USD window3           0.372  0.372         0.0   pass
+              3              + fuel and USD average           0.851  0.851         0.0   pass
+              3  + FAO (all, cereals, oils) window1           0.940  0.940         0.0   pass
+              3  + FAO (all, cereals, oils) window2           0.809  0.809         0.0   pass
+              3  + FAO (all, cereals, oils) window3           0.393  0.393         0.0   pass
+              3  + FAO (all, cereals, oils) average           0.714  0.714         0.0   pass
+              3      + PPI 12-month changes window1           1.394  1.394         0.0   pass
+              3      + PPI 12-month changes window2           0.774  0.774         0.0   pass
+              3      + PPI 12-month changes window3           0.373  0.373         0.0   pass
+              3      + PPI 12-month changes average           0.847  0.847         0.0   pass
+              3 + PPI food (crop, food mfg) window1           1.460  1.460         0.0   pass
+              3 + PPI food (crop, food mfg) window2           0.761  0.761         0.0   pass
+              3 + PPI food (crop, food mfg) window3           0.391  0.391         0.0   pass
+              3 + PPI food (crop, food mfg) average           0.870  0.870         0.0   pass
+              6         Food inflation only window1           2.294  2.294         0.0   pass
+              6         Food inflation only window2           1.563  1.563         0.0   pass
+              6         Food inflation only window3           0.550  0.550         0.0   pass
+              6         Food inflation only average           1.469  1.469         0.0   pass
+              6              + fuel and USD window1           2.215  2.215         0.0   pass
+              6              + fuel and USD window2           1.648  1.648         0.0   pass
+              6              + fuel and USD window3           0.646  0.646         0.0   pass
+              6              + fuel and USD average           1.503  1.503         0.0   pass
+              6  + FAO (all, cereals, oils) window1           1.362  1.362         0.0   pass
+              6  + FAO (all, cereals, oils) window2           1.648  1.648         0.0   pass
+              6  + FAO (all, cereals, oils) window3           0.394  0.394         0.0   pass
+              6  + FAO (all, cereals, oils) average           1.135  1.135         0.0   pass
+              6      + PPI 12-month changes window1           1.929  1.929         0.0   pass
+              6      + PPI 12-month changes window2           1.593  1.593         0.0   pass
+              6      + PPI 12-month changes window3           0.221  0.221         0.0   pass
+              6      + PPI 12-month changes average           1.248  1.248         0.0   pass
+              6 + PPI food (crop, food mfg) window1           1.391  1.391         0.0   pass
+              6 + PPI food (crop, food mfg) window2           1.594  1.594         0.0   pass
+              6 + PPI food (crop, food mfg) window3           0.514  0.514         0.0   pass
+              6 + PPI food (crop, food mfg) average           1.166  1.166         0.0   pass
+Passed 40 of 40 cells
+
+Table a: average over the 3 windows (seeds 0-4) and % change versus food-only
+ horizon_months                      inputs  average  pct_change_vs_food_only
+              1         Food inflation only    0.341                    0.000
+              1              + fuel and USD    0.331                   -3.025
+              1  + FAO (all, cereals, oils)    0.281                  -17.750
+              1      + PPI 12-month changes    0.273                  -19.939
+              1 + PPI food (crop, food mfg)    0.267                  -21.665
+              1               + FAO and PPI    0.293                  -14.329
+              1         + FAO and PPI small    0.269                  -21.280
+              1          + all four factors    0.299                  -12.524
+              1          Same as last value    0.375                    9.818
+              3         Food inflation only    0.851                    0.000
+              3              + fuel and USD    0.853                    0.259
+              3  + FAO (all, cereals, oils)    0.698                  -18.014
+              3      + PPI 12-month changes    0.848                   -0.313
+              3 + PPI food (crop, food mfg)    0.807                   -5.226
+              3               + FAO and PPI    0.698                  -17.955
+              3         + FAO and PPI small    0.765                  -10.149
+              3          + all four factors    0.844                   -0.780
+              3          Same as last value    0.944                   10.979
+              6         Food inflation only    1.465                    0.000
+              6              + fuel and USD    1.508                    2.932
+              6  + FAO (all, cereals, oils)    1.123                  -23.337
+              6      + PPI 12-month changes    1.253                  -14.504
+              6 + PPI food (crop, food mfg)    1.169                  -20.198
+              6               + FAO and PPI    0.975                  -33.456
+              6         + FAO and PPI small    1.151                  -21.420
+              6          + all four factors    1.150                  -21.491
+              6          Same as last value    1.797                   22.650
+              9         Food inflation only    1.961                    0.000
+              9              + fuel and USD    1.937                   -1.199
+              9  + FAO (all, cereals, oils)    1.420                  -27.571
+              9      + PPI 12-month changes    1.411                  -28.038
+              9 + PPI food (crop, food mfg)    1.618                  -17.489
+              9               + FAO and PPI    1.294                  -34.015
+              9         + FAO and PPI small    1.596                  -18.627
+              9          + all four factors    1.528                  -22.059
+              9          Same as last value    2.658                   35.572
+             12         Food inflation only    2.201                    0.000
+             12              + fuel and USD    1.885                  -14.325
+             12  + FAO (all, cereals, oils)    2.648                   20.321
+             12      + PPI 12-month changes    1.898                  -13.754
+             12 + PPI food (crop, food mfg)    2.268                    3.072
+             12               + FAO and PPI    1.800                  -18.218
+             12         + FAO and PPI small    2.068                   -6.032
+             12          + all four factors    1.876                  -14.735
+             12          Same as last value    3.319                   50.843
+
+Table b: windows (of 3) where the input set beats food-only / same-as-last (seeds 0-4)
+ horizon_months                      inputs beats_food_only beats_same_as_last
+              1         Food inflation only               -             2 of 3
+              1              + fuel and USD          2 of 3             3 of 3
+              1  + FAO (all, cereals, oils)          2 of 3             3 of 3
+              1      + PPI 12-month changes          3 of 3             3 of 3
+              1 + PPI food (crop, food mfg)          2 of 3             3 of 3
+              1               + FAO and PPI          2 of 3             3 of 3
+              1         + FAO and PPI small          2 of 3             3 of 3
+              1          + all four factors          1 of 3             3 of 3
+              3         Food inflation only               -             2 of 3
+              3              + fuel and USD          2 of 3             2 of 3
+              3  + FAO (all, cereals, oils)          1 of 3             3 of 3
+              3      + PPI 12-month changes          2 of 3             2 of 3
+              3 + PPI food (crop, food mfg)          1 of 3             3 of 3
+              3               + FAO and PPI          2 of 3             3 of 3
+              3         + FAO and PPI small          2 of 3             3 of 3
+              3          + all four factors          1 of 3             2 of 3
+              6         Food inflation only               -             2 of 3
+              6              + fuel and USD          1 of 3             2 of 3
+              6  + FAO (all, cereals, oils)          2 of 3             2 of 3
+              6      + PPI 12-month changes          2 of 3             2 of 3
+              6 + PPI food (crop, food mfg)          2 of 3             3 of 3
+              6               + FAO and PPI          2 of 3             2 of 3
+              6         + FAO and PPI small          2 of 3             3 of 3
+              6          + all four factors          1 of 3             2 of 3
+              9         Food inflation only               -             3 of 3
+              9              + fuel and USD          1 of 3             3 of 3
+              9  + FAO (all, cereals, oils)          2 of 3             2 of 3
+              9      + PPI 12-month changes          3 of 3             3 of 3
+              9 + PPI food (crop, food mfg)          2 of 3             3 of 3
+              9               + FAO and PPI          2 of 3             2 of 3
+              9         + FAO and PPI small          3 of 3             3 of 3
+              9          + all four factors          1 of 3             3 of 3
+             12         Food inflation only               -             3 of 3
+             12              + fuel and USD          3 of 3             3 of 3
+             12  + FAO (all, cereals, oils)          1 of 3             3 of 3
+             12      + PPI 12-month changes          3 of 3             3 of 3
+             12 + PPI food (crop, food mfg)          2 of 3             3 of 3
+             12               + FAO and PPI          2 of 3             3 of 3
+             12         + FAO and PPI small          2 of 3             3 of 3
+             12          + all four factors          2 of 3             3 of 3
+
+Epochs trained: min 11, max 100, runs that reached 100: 3
+Saved to outputs/: rolling_per_seed.csv, rolling_same_as_last.csv, rolling_per_window_long.csv, rolling_validation_results.csv, rolling_validation_results_seeds0-2.csv, rolling_vs_colab.csv, rolling_table_a_average.csv, rolling_table_b_wins.csv
+exit=0

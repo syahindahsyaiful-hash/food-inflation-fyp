@@ -1,0 +1,28 @@
+# Python environment and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets (never commit)
+.env
+.env.*
+.streamlit/secrets.toml
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large files: none over 50 MB were found (checked 23 Dec 2026)
+
+# Kept on this computer only (not published), chosen by the project owner on 23 Dec 2026
+backups/
+data/raw/
+CLAUDE.md
+outputs/dashboard_screenshots/
+outputs/report_figures.zip
+outputs/report_figures/dash_4_food_item_prices.png
+outputs/report_figures/dash_6_about.png

@@ -1,0 +1,69 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1791295477.023557   23136 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1791295483.709429   23136 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+Training data: 90 months, 2017-04 to 2024-09
+5 horizons x 5 input sets x 5 seeds = 125 training runs
+
+WARNING:tensorflow:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+WARNING:tensorflow:From C:\Users\GO2 SOLUTIONS\venvs\food-inflation-fyp\Lib\site-packages\keras\src\backend\common\global_state.py:82: The name tf.reset_default_graph is deprecated. Please use tf.compat.v1.reset_default_graph instead.
+
+WARNING:tensorflow:5 out of the last 5 calls to <function TensorFlowTrainer.make_predict_function.<locals>.one_step_on_data_distributed at 0x0000022EFFDF2840> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+[run   5/125,   0.6 min] h1  Food inflation only          MAE 0.168 +- 0.005 (same-as-last 0.273)
+WARNING:tensorflow:6 out of the last 6 calls to <function TensorFlowTrainer.make_predict_function.<locals>.one_step_on_data_distributed at 0x0000022F03A3B740> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+[run  10/125,   1.3 min] h1  + fuel and USD               MAE 0.175 +- 0.006 (same-as-last 0.273)
+[run  15/125,   1.9 min] h1  + FAO (all, cereals, oils)   MAE 0.167 +- 0.004 (same-as-last 0.273)
+[run  20/125,   2.3 min] h1  + PPI 12-month changes       MAE 0.168 +- 0.006 (same-as-last 0.273)
+[run  25/125,   2.8 min] h1  + PPI food (crop, food mfg)  MAE 0.184 +- 0.007 (same-as-last 0.273)
+[run  30/125,   3.2 min] h3  Food inflation only          MAE 0.420 +- 0.003 (same-as-last 0.847)
+[run  35/125,   3.9 min] h3  + fuel and USD               MAE 0.431 +- 0.017 (same-as-last 0.847)
+[run  40/125,   4.4 min] h3  + FAO (all, cereals, oils)   MAE 0.445 +- 0.004 (same-as-last 0.847)
+[run  45/125,   5.0 min] h3  + PPI 12-month changes       MAE 0.417 +- 0.021 (same-as-last 0.847)
+[run  50/125,   5.4 min] h3  + PPI food (crop, food mfg)  MAE 0.447 +- 0.008 (same-as-last 0.847)
+[run  55/125,   5.9 min] h6  Food inflation only          MAE 0.650 +- 0.027 (same-as-last 1.793)
+[run  60/125,   6.4 min] h6  + fuel and USD               MAE 0.715 +- 0.071 (same-as-last 1.793)
+[run  65/125,   7.5 min] h6  + FAO (all, cereals, oils)   MAE 0.385 +- 0.063 (same-as-last 1.793)
+[run  70/125,   8.6 min] h6  + PPI 12-month changes       MAE 0.241 +- 0.057 (same-as-last 1.793)
+[run  75/125,   9.6 min] h6  + PPI food (crop, food mfg)  MAE 0.345 +- 0.065 (same-as-last 1.793)
+[run  80/125,  10.1 min] h9  Food inflation only          MAE 2.875 +- 0.170 (same-as-last 2.833)
+[run  85/125,  10.7 min] h9  + fuel and USD               MAE 1.125 +- 0.077 (same-as-last 2.833)
+[run  90/125,  11.2 min] h9  + FAO (all, cereals, oils)   MAE 3.056 +- 0.245 (same-as-last 2.833)
+[run  95/125,  12.4 min] h9  + PPI 12-month changes       MAE 0.822 +- 0.445 (same-as-last 2.833)
+[run 100/125,  12.8 min] h9  + PPI food (crop, food mfg)  MAE 2.504 +- 0.807 (same-as-last 2.833)
+[run 105/125,  13.2 min] h12 Food inflation only          MAE 3.958 +- 0.220 (same-as-last 3.660)
+[run 110/125,  13.7 min] h12 + fuel and USD               MAE 4.311 +- 0.303 (same-as-last 3.660)
+[run 115/125,  14.3 min] h12 + FAO (all, cereals, oils)   MAE 4.248 +- 0.332 (same-as-last 3.660)
+[run 120/125,  15.6 min] h12 + PPI 12-month changes       MAE 2.728 +- 1.118 (same-as-last 3.660)
+[run 125/125,  16.1 min] h12 + PPI food (crop, food mfg)  MAE 4.147 +- 0.346 (same-as-last 3.660)
+
+Validation MAE (15 months, real % units), mean +- std over 5 seeds
+  h inputs                                  mine           Colab tolerance          ok? same-as-last
+  1 Food inflation only          0.168 +- 0.005  0.168 +- 0.005     0.030          yes        0.273
+  1 + fuel and USD               0.175 +- 0.006  0.175 +- 0.006     0.030          yes        0.273
+  1 + FAO (all, cereals, oils)   0.167 +- 0.004  0.167 +- 0.004     0.030          yes        0.273
+  1 + PPI 12-month changes       0.168 +- 0.006  0.168 +- 0.006     0.030          yes        0.273
+  1 + PPI food (crop, food mfg)  0.184 +- 0.007  0.184 +- 0.007     0.030          yes        0.273
+  3 Food inflation only          0.420 +- 0.003  0.420 +- 0.003     0.030          yes        0.847
+  3 + fuel and USD               0.431 +- 0.017  0.431 +- 0.017     0.035          yes        0.847
+  3 + FAO (all, cereals, oils)   0.445 +- 0.004  0.445 +- 0.004     0.030          yes        0.847
+  3 + PPI 12-month changes       0.417 +- 0.021  0.417 +- 0.021     0.041          yes        0.847
+  3 + PPI food (crop, food mfg)  0.447 +- 0.008  0.447 +- 0.008     0.030          yes        0.847
+  6 Food inflation only          0.650 +- 0.027  0.650 +- 0.027     0.054          yes        1.793
+  6 + fuel and USD               0.715 +- 0.071  0.715 +- 0.071     0.143          yes        1.793
+  6 + FAO (all, cereals, oils)   0.385 +- 0.063  0.385 +- 0.063     0.125          yes        1.793
+  6 + PPI 12-month changes       0.241 +- 0.057  0.241 +- 0.057     0.114          yes        1.793
+  6 + PPI food (crop, food mfg)  0.345 +- 0.065  0.345 +- 0.065     0.130          yes        1.793
+  9 Food inflation only          2.875 +- 0.170               -         - no reference        2.833
+  9 + fuel and USD               1.125 +- 0.077               -         - no reference        2.833
+  9 + FAO (all, cereals, oils)   3.056 +- 0.245               -         - no reference        2.833
+  9 + PPI 12-month changes       0.822 +- 0.445               -         - no reference        2.833
+  9 + PPI food (crop, food mfg)  2.504 +- 0.807               -         - no reference        2.833
+ 12 Food inflation only          3.958 +- 0.220               -         - no reference        3.660
+ 12 + fuel and USD               4.311 +- 0.303               -         - no reference        3.660
+ 12 + FAO (all, cereals, oils)   4.248 +- 0.332               -         - no reference        3.660
+ 12 + PPI 12-month changes       2.728 +- 1.118               -         - no reference        3.660
+ 12 + PPI food (crop, food mfg)  4.147 +- 0.346               -         - no reference        3.660
+
+Outside tolerance: 0 of 15
+Saved outputs/validation_results_horizons.csv, validation_results_per_seed.csv, validation_vs_colab.csv
+exit=0

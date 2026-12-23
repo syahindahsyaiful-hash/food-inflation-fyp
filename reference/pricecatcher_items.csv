@@ -1,0 +1,34 @@
+item_code,group_en,name_en,name_bm,card,unit,status
+1,Fresh food,"Chicken (cleaned, standard)",Ayam bersih (standard),Chicken,1kg,approved
+1109,Fresh food,"Eggs (chicken, grade A, 30 eggs)",Telur ayam gred A (30 biji),Eggs,30 biji,approved
+1476,Fresh food,Indian mackerel,Ikan kembung,Fish,1kg,approved
+105,Fresh food,Round cabbage (local),Kubis bulat (tempatan),Vegetables,1kg,approved
+1370,Fresh food,Imported beef (topside),,,1kg,approved
+1437,Fresh food,Barramundi (sea bass),,,1kg,approved
+1921,Fresh food,Red tilapia,,,1kg,approved
+1391,Fresh food,Large white prawns,,,1kg,approved
+845,Fresh food,Squid,,,1kg,approved
+114,Fresh food,Tomato,,,1kg,approved
+93,Fresh food,Red chilli (Kulai),,,1kg,approved
+1559,Fresh food,Water spinach (kangkung),,,1kg,approved
+113,Fresh food,Cucumber,,,1kg,approved
+19,Fresh food,Banana (pisang emas),,,1kg,approved
+102,Fresh food,Grated coconut,,,1kg,approved
+129,Dry goods,Yellow onion,,,1kg,approved
+1564,Dry goods,Garlic (imported from China),,,1kg,approved
+132,Dry goods,Shallots (imported from Thailand),,,1kg,approved
+861,Dry goods,Potato (Holland),,,1kg,approved
+904,Packaged goods,"Rice (Beras Super Cap Rambutan 5%, imported, 10 kg)",Beras Super Cap Rambutan 5% (import),Rice,10 kg,approved
+918,Packaged goods,"Cooking oil (packet, 1 kg)",Minyak masak paket,Cooking oil,1kg,approved
+263,Packaged goods,"Cooking oil (Buruh brand, 5 kg)",,,5 kg,approved
+1590,Packaged goods,"White sugar (fine, 1 kg)",,,1kg,approved
+917,Packaged goods,"Wheat flour (Cap Sauh, 1 kg)",,,1kg,approved
+1976,Packaged goods,"Instant noodles (Maggi curry, 5 x 79 g)",,,5 X 79g,approved
+191,Packaged goods,"Canned sardines (Ayam brand, 425 g)",,,425 g,approved
+883,Packaged goods,"Sweetened creamer (F&N, 500 g)",,,500 g,approved
+180,Drinks,"BOH tea bags (100 bags)",,,100 beg,approved
+929,Drinks,"Nescafe Classic (200 g)",,,200 g,approved
+224,Drinks,"Fresh milk (Dutch Lady, 1 L)",,,1 liter,approved
+299,Milk and baby products,"Infant formula (Lactogen 1, 650 g)",,,650g,approved
+2009,Milk and baby products,"Growing-up milk (Dutch Lady 123, various flavours, 850 g)",,,850g,approved
+1145,Milk and baby products,"Baby cereal (Nestle Cerelac rice, 500 g)",,,500 g,approved

@@ -1,0 +1,126 @@
+horizon_months,inputs,seed,val_MAE,epochs_run
+1,Food inflation only,0,0.16475976926671532,20
+1,Food inflation only,1,0.16729299444720758,21
+1,Food inflation only,2,0.16074416608699973,19
+1,Food inflation only,3,0.16904356237761375,19
+1,Food inflation only,4,0.1765528633908266,27
+1,+ fuel and USD,0,0.17567404229897063,23
+1,+ fuel and USD,1,0.18382030112126085,32
+1,+ fuel and USD,2,0.16413744540675432,19
+1,+ fuel and USD,3,0.17602700330604218,20
+1,+ fuel and USD,4,0.17450024568849679,21
+1,"+ FAO (all, cereals, oils)",0,0.16987486735335786,18
+1,"+ FAO (all, cereals, oils)",1,0.16800627992453157,19
+1,"+ FAO (all, cereals, oils)",2,0.15927560460205634,16
+1,"+ FAO (all, cereals, oils)",3,0.16722872256469262,16
+1,"+ FAO (all, cereals, oils)",4,0.17202922184115044,18
+1,+ PPI 12-month changes,0,0.17741686983226307,19
+1,+ PPI 12-month changes,1,0.17004691817059348,19
+1,+ PPI 12-month changes,2,0.16102702915667275,17
+1,+ PPI 12-month changes,3,0.16035600926551621,17
+1,+ PPI 12-month changes,4,0.16927433070204023,18
+1,"+ PPI food (crop, food mfg)",0,0.1875120328686806,18
+1,"+ PPI food (crop, food mfg)",1,0.1955764873852617,20
+1,"+ PPI food (crop, food mfg)",2,0.1825984129578095,17
+1,"+ PPI food (crop, food mfg)",3,0.18015162637239523,16
+1,"+ PPI food (crop, food mfg)",4,0.17568467415808875,17
+3,Food inflation only,0,0.41892597684699345,20
+3,Food inflation only,1,0.416933367224247,21
+3,Food inflation only,2,0.41980019179746075,19
+3,Food inflation only,3,0.4195089399840043,21
+3,Food inflation only,4,0.42607433299501896,20
+3,+ fuel and USD,0,0.4331120545608725,24
+3,+ fuel and USD,1,0.40586171393701836,23
+3,+ fuel and USD,2,0.4188597649580089,21
+3,+ fuel and USD,3,0.44571689437057843,21
+3,+ fuel and USD,4,0.45389322802867954,21
+3,"+ FAO (all, cereals, oils)",0,0.44234445965003616,25
+3,"+ FAO (all, cereals, oils)",1,0.4482050284143699,29
+3,"+ FAO (all, cereals, oils)",2,0.4514562558000765,24
+3,"+ FAO (all, cereals, oils)",3,0.4416474790789415,17
+3,"+ FAO (all, cereals, oils)",4,0.4413859057602882,26
+3,+ PPI 12-month changes,0,0.43021762355770515,20
+3,+ PPI 12-month changes,1,0.4352571665806843,20
+3,+ PPI 12-month changes,2,0.41293671986459124,29
+3,+ PPI 12-month changes,3,0.4271818790098879,19
+3,+ PPI 12-month changes,4,0.3782244337744633,45
+3,"+ PPI food (crop, food mfg)",0,0.458826717352758,23
+3,"+ PPI food (crop, food mfg)",1,0.44091486834755345,20
+3,"+ PPI food (crop, food mfg)",2,0.44509031508987723,18
+3,"+ PPI food (crop, food mfg)",3,0.4359195674906255,17
+3,"+ PPI food (crop, food mfg)",4,0.45415814990527603,18
+6,Food inflation only,0,0.6216498962449795,21
+6,Food inflation only,1,0.6278565273684407,21
+6,Food inflation only,2,0.6731595579545488,20
+6,Food inflation only,3,0.6362961387720998,19
+6,Food inflation only,4,0.6911451929545696,21
+6,+ fuel and USD,0,0.6957845363824272,23
+6,+ fuel and USD,1,0.606711904596726,22
+6,+ fuel and USD,2,0.7535662335352293,23
+6,+ fuel and USD,3,0.698212316255137,21
+6,+ fuel and USD,4,0.8230368390495328,21
+6,"+ FAO (all, cereals, oils)",0,0.33825881429971455,60
+6,"+ FAO (all, cereals, oils)",1,0.4342334179941958,47
+6,"+ FAO (all, cereals, oils)",2,0.4161094505584359,56
+6,"+ FAO (all, cereals, oils)",3,0.2868672481171483,74
+6,"+ FAO (all, cereals, oils)",4,0.45154208769680154,49
+6,+ PPI 12-month changes,0,0.22431782140678008,65
+6,+ PPI 12-month changes,1,0.35296459369007355,47
+6,+ PPI 12-month changes,2,0.20705431991024112,69
+6,+ PPI 12-month changes,3,0.196755569073075,62
+6,+ PPI 12-month changes,4,0.22401648729766144,58
+6,"+ PPI food (crop, food mfg)",0,0.36564300746788897,63
+6,"+ PPI food (crop, food mfg)",1,0.3007591764022423,81
+6,"+ PPI food (crop, food mfg)",2,0.30444769145422124,64
+6,"+ PPI food (crop, food mfg)",3,0.29105509790928114,57
+6,"+ PPI food (crop, food mfg)",4,0.46421772171736647,49
+9,Food inflation only,0,2.9776518109798147,11
+9,Food inflation only,1,2.894147798152028,11
+9,Food inflation only,2,2.895418241903489,11
+9,Food inflation only,3,2.5571624494932577,11
+9,Food inflation only,4,3.052436627034621,11
+9,+ fuel and USD,0,1.033303350391116,32
+9,+ fuel and USD,1,1.138370781982971,34
+9,+ fuel and USD,2,1.155238604096561,35
+9,+ fuel and USD,3,1.052981095181169,32
+9,+ fuel and USD,4,1.2464220002056028,35
+9,"+ FAO (all, cereals, oils)",0,3.2275965326944487,11
+9,"+ FAO (all, cereals, oils)",1,2.846980251399038,11
+9,"+ FAO (all, cereals, oils)",2,3.3626575612027088,11
+9,"+ FAO (all, cereals, oils)",3,2.7000318654408013,11
+9,"+ FAO (all, cereals, oils)",4,3.1406491832234154,11
+9,+ PPI 12-month changes,0,0.3800363827033478,85
+9,+ PPI 12-month changes,1,1.3298796226911849,46
+9,+ PPI 12-month changes,2,0.45810208318050366,85
+9,+ PPI 12-month changes,3,1.3947712796644953,32
+9,+ PPI 12-month changes,4,0.5487303313706502,99
+9,"+ PPI food (crop, food mfg)",0,0.951816514234464,28
+9,"+ PPI food (crop, food mfg)",1,2.7933175725751695,11
+9,"+ PPI food (crop, food mfg)",2,3.191448611640762,11
+9,"+ PPI food (crop, food mfg)",3,2.541945172036532,11
+9,"+ PPI food (crop, food mfg)",4,3.0411323205979257,11
+12,Food inflation only,0,4.057044302811771,11
+12,Food inflation only,1,3.9565834784447396,11
+12,Food inflation only,2,3.991554546141652,11
+12,Food inflation only,3,3.559072770461566,11
+12,Food inflation only,4,4.225842802800211,11
+12,+ fuel and USD,0,4.465524850454744,11
+12,+ fuel and USD,1,4.15334182961568,11
+12,+ fuel and USD,2,4.3384893242521665,11
+12,+ fuel and USD,3,3.846309659478258,11
+12,+ fuel and USD,4,4.751510902794207,11
+12,"+ FAO (all, cereals, oils)",0,4.406926043229083,11
+12,"+ FAO (all, cereals, oils)",1,3.937712785570511,11
+12,"+ FAO (all, cereals, oils)",2,4.692384437325261,11
+12,"+ FAO (all, cereals, oils)",3,3.793799513979901,11
+12,"+ FAO (all, cereals, oils)",4,4.40758892618931,11
+12,+ PPI 12-month changes,0,2.9412388130842997,57
+12,+ PPI 12-month changes,1,2.0411249777467755,100
+12,+ PPI 12-month changes,2,3.354080834893443,23
+12,+ PPI 12-month changes,3,1.0194704734313398,100
+12,+ PPI 12-month changes,4,4.282818503040644,11
+12,"+ PPI food (crop, food mfg)",0,4.4067125826818625,11
+12,"+ PPI food (crop, food mfg)",1,3.9437706325995827,11
+12,"+ PPI food (crop, food mfg)",2,4.5128816590048135,11
+12,"+ PPI food (crop, food mfg)",3,3.5696066865153417,11
+12,"+ PPI food (crop, food mfg)",4,4.301489777398353,11
